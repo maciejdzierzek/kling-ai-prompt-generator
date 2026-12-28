@@ -2,11 +2,13 @@
 
 > A Claude skill for generating professional Kling AI video prompts.
 > Works with Claude.ai, Claude Desktop, and Claude Code.
-> Supports Kling 3.0, Avatar 2.0 (talking avatars), Multi-Shot Storyboards, Character LoRA, Draft Mode, and Motion Control workflows.
+> Supports Kling 4.0, the VIDEO 3.0 series, Avatar 2.0 (talking avatars), Multi-Shot Storyboards, Character LoRA, Draft Mode, and Motion Control workflows.
 
-[![Live Generator](https://img.shields.io/badge/Live_Generator-maciejdzierzek.com-blue)](https://maciejdzierzek.com/narzedzia/generator-promptow/?model=kling)
+[![Live Generator](https://img.shields.io/badge/Live_Generator-maciejdzierzek.com-blue)](https://maciejdzierzek.com/en/prompt-generator/?model=kling)
 [![Claude Skill](https://img.shields.io/badge/Claude-Skill-orange)](https://claude.ai)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+**Try it in your browser first:** the [free Kling AI prompt generator](https://maciejdzierzek.com/en/prompt-generator/?model=kling) builds prompts from a form. No install, no account, nothing you type is sent anywhere.
 
 ---
 
@@ -17,8 +19,6 @@ A skill for Claude that helps you write professional Kling AI video prompts - st
 Works with **Claude.ai** (web), **Claude Desktop**, and **Claude Code** - all three support the same skill format via the Customize > Skills panel.
 
 Developed and used daily in production by [Maciej Dzierżek](https://maciejdzierzek.com) - consultant, trainer, and creator from Poland who works with Kling AI professionally.
-
-**Try the interactive web version (no installation needed):** [maciejdzierzek.com/narzedzia/generator-promptow](https://maciejdzierzek.com/narzedzia/generator-promptow/?model=kling)
 
 ---
 
@@ -86,20 +86,20 @@ One marketplace, all my skills - see [maciejdzierzek/claude-plugins](https://git
 
 ```bash
 mkdir -p ~/.claude/skills/kling-ai
-cp skills/kling-ai/SKILL.md ~/.claude/skills/kling-ai/SKILL.md
+cp -R skills/kling-ai/. ~/.claude/skills/kling-ai/
 ```
 
 For project-specific use:
 ```bash
 mkdir -p /your-project/.claude/skills/kling-ai
-cp skills/kling-ai/SKILL.md /your-project/.claude/skills/kling-ai/SKILL.md
+cp -R skills/kling-ai/. /your-project/.claude/skills/kling-ai/
 ```
 
 Reload Claude Code. The skill activates automatically.
 
 ### Interactive web generator (no installation)
 
-Use directly at: [maciejdzierzek.com/narzedzia/generator-promptow](https://maciejdzierzek.com/narzedzia/generator-promptow/?model=kling)
+Use directly at: [maciejdzierzek.com/en/prompt-generator](https://maciejdzierzek.com/en/prompt-generator/?model=kling)
 
 No API key, no registration, no data sent to servers. Works entirely in your browser.
 
@@ -116,7 +116,7 @@ The product is a perfume bottle and I want subtle light reflections moving.
 
 ```
 I need a text-to-video prompt for a cinematic portrait of a woman in a cafe.
-She should slowly turn toward the camera. Using Kling 3.0.
+She should slowly turn toward the camera. Using Kling 4.0.
 ```
 
 For Avatar 2.0 (talking avatars):
@@ -212,8 +212,8 @@ See [examples/](examples/) for ready-to-use prompts with notes on expected resul
 
 Built by [Maciej Dzierżek](https://maciejdzierzek.com) - consultant, trainer, and creator based in Poland. He helps businesses implement AI in their workflows through training, consulting, and hands-on tools.
 
-- Website: [maciejdzierzek.com](https://maciejdzierzek.com)
-- All AI tools: [maciejdzierzek.com/narzedzia](https://maciejdzierzek.com/narzedzia/)
+- Website: [maciejdzierzek.com](https://maciejdzierzek.com) (in Polish)
+- Free prompt generator: [maciejdzierzek.com/en/prompt-generator](https://maciejdzierzek.com/en/prompt-generator/)
 
 ---
 
